@@ -4,7 +4,6 @@
 #include <OneWire.h>
 #include <DallasTemperature.h>
 
-// === PROTOTIPO DE FUNCIÓN (Soluciona el error) ===
 void actualizarPantalla();
 
 // Configuración de la pantalla LCD
