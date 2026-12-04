@@ -1,5 +1,4 @@
-# 🌡️ Práctica: Sistema automatizado de control térmico (Calentamiento y Enfriamiento con histéresis) en ESP32
-
+# 🌡️ Práctica: Medición de temperatura con DS18B20 y LCD 16×2 I2C
 ---
 
 ## 📋 Descripción
